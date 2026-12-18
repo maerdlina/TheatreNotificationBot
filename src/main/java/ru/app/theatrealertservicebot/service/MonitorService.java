@@ -1,4 +1,3 @@
-
 package ru.app.theatrealertservicebot.service;
 
 import lombok.RequiredArgsConstructor;
@@ -43,10 +42,7 @@ public class MonitorService {
             TheatreType theatre = parser.getTheatre();
 
             try {
-                log.info(
-                        "Проверяем афишу: {}",
-                        theatre.getDisplayName()
-                );
+                log.info("Проверяем афишу: {}", theatre.getDisplayName());
 
                 List<Performance> performances = parser.parse();
 
@@ -96,11 +92,8 @@ public class MonitorService {
             }
         }
 
-        // Если не удалось проверить ни один театр
         if (!hasSuccessfulParser) {
-            log.warn(
-                    "Не удалось получить данные ни от одного театра."
-            );
+            log.warn("Не удалось получить данные ни от одного театра.");
 
             telegramService.sendMessage(
                     "⚠️ Theatre Alert Bot\n\n" +
@@ -113,11 +106,9 @@ public class MonitorService {
             return;
         }
 
-        // Первичный сбор
         if (baseline) {
             log.info(
-                    "Первичный сбор завершён. " +
-                            "Существующие спектакли не отправляются как новые."
+                    "Первичный сбор завершён. Существующие спектакли не отправляются как новые."
             );
 
             snapshotStorage.save(snapshot);
@@ -138,33 +129,37 @@ public class MonitorService {
                 .changes(allChanges)
                 .build();
 
-        // Если найдены изменения
+        snapshotStorage.save(snapshot);
+
+        // Отправляем сводку об изменениях или об их отсутствии.
         if (scanResult.hasChanges()) {
-            String summary = reportService.createSummary(scanResult);
-
-            telegramService.sendMessage(summary);
-
-            for (TheatreChanges changes : scanResult.getChanges()) {
-                if (!changes.hasChanges()) {
-                    continue;
-                }
-
-                String details = reportService.createTheatreDetails(changes);
-
-                telegramService.sendMessage(details);
-            }
-
+            telegramService.sendMessage(
+                    reportService.createSummary(scanResult)
+            );
         } else {
-            // Если изменений нет
             telegramService.sendMessage(
                     "✅ Theatre Alert Bot\n\n" +
                             "Проверка театральных афиш завершена.\n" +
-                            "Новых спектаклей, дат и премьер не обнаружено." +
-                            createFailureMessage(failedTheatres)
+                            "Новых спектаклей, дат и премьер не обнаружено."
             );
         }
 
-        snapshotStorage.save(snapshot);
+        // Всегда отправляем текущую афишу всех успешно проверенных театров.
+        for (TheatreChanges changes : allChanges) {
+            String details = reportService.createTheatreDetails(changes);
+
+            if (details != null && !details.isBlank()) {
+                telegramService.sendMessage(details);
+            }
+        }
+
+        if (!failedTheatres.isEmpty()) {
+            telegramService.sendMessage(
+                    "⚠️ Не удалось обновить афиши следующих театров:\n" +
+                            String.join("\n", failedTheatres) +
+                            "\n\nДля них сохранены последние успешно полученные данные."
+            );
+        }
 
         log.info("Проверка театральных афиш завершена");
     }

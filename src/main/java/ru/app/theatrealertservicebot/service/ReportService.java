@@ -1,3 +1,4 @@
+
 package ru.app.theatrealertservicebot.service;
 
 import org.springframework.stereotype.Service;
@@ -9,6 +10,7 @@ import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.LinkedHashMap;
 import java.util.List;
+import java.util.Locale;
 import java.util.Map;
 import java.util.Set;
 import java.util.stream.Collectors;
@@ -26,40 +28,54 @@ public class ReportService {
             "Другое"
     );
 
+    private static final Set<String> IGNORED_TITLES = Set.of(
+            "ближайшие спектакли",
+            "состав",
+            "афиша",
+            "репертуар",
+            "мюзиклы-проекты",
+            "репертуарные спектакли",
+            "изменения в составах"
+    );
+
     public String createSummary(ScanResult scanResult) {
         StringBuilder message = new StringBuilder();
 
-        message.append("🎭 Результаты проверки афиш\n\n");
+        message.append("🎭 РЕЗУЛЬТАТЫ ПРОВЕРКИ АФИШ\n");
+        message.append("━━━━━━━━━━━━━━━━━━━━\n\n");
+
+        boolean hasChanges = false;
 
         for (TheatreChanges changes : scanResult.getChanges()) {
             if (!changes.hasChanges()) {
                 continue;
             }
 
-            message.append(changes.getTheatre().getDisplayName())
-                    .append("\n");
+            hasChanges = true;
+
+            message.append("🏛 ")
+                    .append(changes.getTheatre().getDisplayName())
+                    .append("\n\n");
 
             appendNames(
                     message,
-                    "Новые постановки:",
+                    "🆕 Новые постановки",
                     changes.getNewProductions()
             );
 
-            appendNames(
-                    message,
-                    "Новые даты:",
-                    changes.getNewDates().stream()
-                            .map(Performance::getTitle)
-                            .collect(Collectors.toSet())
-            );
+            appendNewDates(message, changes.getNewDates());
 
             appendNames(
                     message,
-                    "Премьеры:",
+                    "✨ Премьеры",
                     changes.getNewPremieres()
             );
 
-            message.append("\n");
+            message.append("━━━━━━━━━━━━━━━━━━━━\n\n");
+        }
+
+        if (!hasChanges) {
+            message.append("Новых спектаклей, дат и премьер не обнаружено.");
         }
 
         return message.toString().trim();
@@ -70,27 +86,57 @@ public class ReportService {
 
         message.append("🎭 ")
                 .append(changes.getTheatre().getDisplayName())
-                .append("\n\n");
+                .append("\n");
+
+        message.append("━━━━━━━━━━━━━━━━━━━━\n\n");
+
+        List<Performance> performances = changes.getCurrentPerformances()
+                .stream()
+                .filter(this::isDisplayable)
+                .sorted(Comparator
+                        .comparing(
+                                Performance::getDateTime,
+                                Comparator.nullsLast(String::compareTo)
+                        )
+                        .thenComparing(
+                                Performance::getTitle,
+                                Comparator.nullsLast(String::compareTo)
+                        ))
+                .collect(Collectors.toMap(
+                        this::createDisplayKey,
+                        performance -> performance,
+                        (first, second) -> first,
+                        LinkedHashMap::new
+                ))
+                .values()
+                .stream()
+                .toList();
 
         Map<String, List<Performance>> grouped =
-                groupByCategory(changes.getCurrentPerformances());
+                groupByCategory(performances);
+
+        boolean hasPerformances = false;
 
         for (String category : CATEGORY_ORDER) {
-            List<Performance> performances = grouped.get(category);
+            List<Performance> categoryPerformances = grouped.get(category);
 
-            if (performances == null || performances.isEmpty()) {
+            if (categoryPerformances == null || categoryPerformances.isEmpty()) {
                 continue;
             }
 
-            message.append(">> ")
-                    .append(category)
-                    .append("\n");
+            hasPerformances = true;
 
-            for (Performance performance : performances) {
+            message.append("▸ ")
+                    .append(category.toUpperCase(Locale.ROOT))
+                    .append("\n\n");
+
+            for (Performance performance : categoryPerformances) {
                 appendPerformance(message, performance);
             }
+        }
 
-            message.append("\n");
+        if (!hasPerformances) {
+            message.append("Не удалось найти спектакли.");
         }
 
         return message.toString().trim();
@@ -101,73 +147,104 @@ public class ReportService {
     ) {
         Map<String, List<Performance>> result = new LinkedHashMap<>();
 
-        performances.stream()
-                .sorted(Comparator.comparing(
-                        Performance::getDateTime,
-                        Comparator.nullsLast(String::compareTo)
-                ))
-                .forEach(performance -> {
-                    String category = performance.getCategory();
+        for (Performance performance : performances) {
+            String category = normalizeCategory(performance.getCategory());
 
-                    if (category == null || category.isBlank()) {
-                        category = "Другое";
-                    }
-
-                    result.computeIfAbsent(
-                            category,
-                            key -> new ArrayList<>()
-                    ).add(performance);
-                });
+            result.computeIfAbsent(
+                    category,
+                    key -> new ArrayList<>()
+            ).add(performance);
+        }
 
         return result;
+    }
+
+    private String normalizeCategory(String category) {
+        if (category == null || category.isBlank()) {
+            return "Другое";
+        }
+
+        String value = category.trim();
+
+        if (value.equalsIgnoreCase("Драма")
+                || value.equalsIgnoreCase("Комедия")
+                || value.equalsIgnoreCase("Трагедия")
+                || value.equalsIgnoreCase("Спектакль")) {
+            return "Драматический спектакль";
+        }
+
+        for (String known : CATEGORY_ORDER) {
+            if (known.equalsIgnoreCase(value)) {
+                return known;
+            }
+        }
+
+        return "Другое";
     }
 
     private void appendPerformance(
             StringBuilder message,
             Performance performance
     ) {
-        message.append(performance.getTitle())
+        message.append("🎟 ")
+                .append(performance.getTitle())
                 .append("\n");
 
-        message.append(performance.getDateTime())
-                .append("\n");
+        if (performance.getDateTime() != null
+                && !performance.getDateTime().isBlank()) {
+            message.append("📅 ")
+                    .append(performance.getDateTime())
+                    .append("\n");
+        }
 
-        message.append("Места: ")
-                .append(valueOrUnknown(performance.getSeats()))
-                .append("\n");
-
-        message.append("Цена: ")
+        message.append("💰 Цена: ")
                 .append(formatPrice(performance))
+                .append("\n");
+
+        message.append("💺 Билеты: ")
+                .append(formatSeats(performance))
                 .append("\n");
 
         if (performance.getUrl() != null
                 && !performance.getUrl().isBlank()) {
-            message.append(performance.getUrl())
+            message.append("🔗 ")
+                    .append(performance.getUrl())
                     .append("\n");
         }
 
         message.append("\n");
     }
 
-    private String formatPrice(Performance performance) {
-        String min = valueOrUnknown(performance.getMinPrice());
-        String max = valueOrUnknown(performance.getMaxPrice());
+    private void appendNewDates(
+            StringBuilder message,
+            List<Performance> performances
+    ) {
+        message.append("📅 Новые даты\n");
 
-        if ("нет данных".equals(min) && "нет данных".equals(max)) {
-            return "нет данных";
+        if (performances == null || performances.isEmpty()) {
+            message.append("— нет\n\n");
+            return;
         }
 
-        if (min.equals(max)) {
-            return min;
-        }
+        performances.stream()
+                .filter(this::isDisplayable)
+                .sorted(Comparator.comparing(
+                        Performance::getDateTime,
+                        Comparator.nullsLast(String::compareTo)
+                ))
+                .forEach(performance -> {
+                    message.append("• ");
 
-        return "от " + min + " до " + max;
-    }
+                    if (performance.getDateTime() != null) {
+                        message.append(performance.getDateTime())
+                                .append(" — ");
+                    }
 
-    private String valueOrUnknown(String value) {
-        return value == null || value.isBlank()
-                ? "нет данных"
-                : value;
+                    message.append(performance.getTitle())
+                            .append("\n");
+                });
+
+        message.append("\n");
     }
 
     private void appendNames(
@@ -179,16 +256,99 @@ public class ReportService {
                 .append("\n");
 
         if (values == null || values.isEmpty()) {
-            message.append("— нет\n");
+            message.append("— нет\n\n");
             return;
         }
 
         values.stream()
-                .sorted()
+                .filter(this::isValidTitle)
+                .sorted(String.CASE_INSENSITIVE_ORDER)
                 .forEach(value ->
                         message.append("• ")
                                 .append(value)
                                 .append("\n")
                 );
+
+        message.append("\n");
+    }
+
+    private String formatPrice(Performance performance) {
+        String min = performance.getMinPrice();
+        String max = performance.getMaxPrice();
+
+        if (isUnknown(min) && isUnknown(max)) {
+            return "уточнить на сайте театра";
+        }
+
+        if (isUnknown(min)) {
+            return max;
+        }
+
+        if (isUnknown(max)) {
+            return min;
+        }
+
+        if (min.equals(max)) {
+            return min;
+        }
+
+        return "от " + min + " до " + max;
+    }
+
+    private String formatSeats(Performance performance) {
+        if (performance.getSeats() == null
+                || performance.getSeats().isBlank()) {
+            return "уточнить на сайте театра";
+        }
+
+        return performance.getSeats();
+    }
+
+    private boolean isUnknown(String value) {
+        return value == null
+                || value.isBlank()
+                || value.equalsIgnoreCase("нет данных");
+    }
+
+    private boolean isDisplayable(Performance performance) {
+        if (performance == null || !isValidTitle(performance.getTitle())) {
+            return false;
+        }
+
+        String url = performance.getUrl();
+
+        if (url != null) {
+            String lowerUrl = url.toLowerCase(Locale.ROOT);
+
+            if (lowerUrl.contains("/staff")
+                    || lowerUrl.contains("theater_managment/staff")) {
+                return false;
+            }
+        }
+
+        return true;
+    }
+
+    private boolean isValidTitle(String title) {
+        if (title == null || title.isBlank()) {
+            return false;
+        }
+
+        String normalized = title.trim().toLowerCase(Locale.ROOT);
+
+        return !IGNORED_TITLES.contains(normalized)
+                && normalized.length() >= 3;
+    }
+
+    private String createDisplayKey(Performance performance) {
+        return normalizeKey(performance.getTitle())
+                + "|"
+                + normalizeKey(performance.getDateTime());
+    }
+
+    private String normalizeKey(String value) {
+        return value == null
+                ? ""
+                : value.trim().toLowerCase(Locale.ROOT);
     }
 }
