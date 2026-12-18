@@ -244,17 +244,6 @@
         "performanceKey" : "сердцефранкенштейна|10012027",
         "titleKey" : "сердцефранкенштейна"
       }, {
-        "title" : "18.12.2026 19:30",
-        "category" : null,
-        "dateTime" : "18.12.2026",
-        "seats" : null,
-        "minPrice" : null,
-        "maxPrice" : null,
-        "url" : "https://mosoperetta.ru/index.php/tools/packages/theater_managment/staff?id=5067&title=%D0%92%D0%A1%D0%95+%D0%94%D0%95%D0%9B%D0%9E+%D0%92+%D0%A8%D0%9B%D0%AF%D0%9F%D0%9A%D0%95",
-        "premiere" : false,
-        "performanceKey" : "181220261930|18122026",
-        "titleKey" : "181220261930"
-      }, {
         "title" : "ГРАФ ОРЛОВ",
         "category" : null,
         "dateTime" : "19 Декабря 2026",
@@ -324,39 +313,6 @@
         "premiere" : false,
         "performanceKey" : "гастролив2026году|",
         "titleKey" : "гастролив2026году"
-      }, {
-        "title" : "АННА КАРЕНИНА Л.Н. Толстой",
-        "category" : null,
-        "dateTime" : "",
-        "seats" : null,
-        "minPrice" : null,
-        "maxPrice" : null,
-        "url" : "https://www.maly.ru/spectacle/view?name=annakarenina",
-        "premiere" : false,
-        "performanceKey" : "аннакарениналнтолстой|",
-        "titleKey" : "аннакарениналнтолстой"
-      }, {
-        "title" : "ВОЛКИ И ОВЦЫ А.Н.Островский",
-        "category" : null,
-        "dateTime" : "",
-        "seats" : null,
-        "minPrice" : null,
-        "maxPrice" : null,
-        "url" : "https://www.maly.ru/spectacle/view?name=wolves",
-        "premiere" : false,
-        "performanceKey" : "волкииовцыаностровский|",
-        "titleKey" : "волкииовцыаностровский"
-      }, {
-        "title" : "РАССТРОЕННАЯ СЕМЬЯ Императрица Екатерина Вторая",
-        "category" : null,
-        "dateTime" : "",
-        "seats" : null,
-        "minPrice" : null,
-        "maxPrice" : null,
-        "url" : "https://www.maly.ru/spectacle/view?name=rasstroyennayasemia",
-        "premiere" : false,
-        "performanceKey" : "расстроеннаясемьяимператрицаекатеринавторая|",
-        "titleKey" : "расстроеннаясемьяимператрицаекатеринавторая"
       }, {
         "title" : "КАПИТАНСКАЯ ДОЧКА А.С. Пушкин",
         "category" : null,
@@ -701,24 +657,24 @@
       }, {
         "title" : "2026 год",
         "category" : "Балет",
-        "dateTime" : "18 декабря 2026",
+        "dateTime" : "19 декабря 2026",
         "seats" : null,
         "minPrice" : null,
         "maxPrice" : null,
         "url" : "https://www.maly.ru/afisha",
         "premiere" : false,
-        "performanceKey" : "2026год|18декабря2026",
+        "performanceKey" : "2026год|19декабря2026",
         "titleKey" : "2026год"
       }, {
         "title" : "Архив афиш",
         "category" : "Балет",
-        "dateTime" : "18 декабря 2026",
+        "dateTime" : "19 декабря 2026",
         "seats" : null,
         "minPrice" : null,
         "maxPrice" : null,
         "url" : "https://www.maly.ru/afisha-month",
         "premiere" : false,
-        "performanceKey" : "архивафиш|18декабря2026",
+        "performanceKey" : "архивафиш|19декабря2026",
         "titleKey" : "архивафиш"
       }, {
         "title" : "В ПОИСКАХ ВЕСНЫ",
