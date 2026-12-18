@@ -19,7 +19,6 @@ import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Locale;
 import java.util.Map;
-import java.util.Set;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
@@ -37,7 +36,8 @@ public abstract class AbstractTheatreParser implements TheatreParser {
     );
 
     private static final Pattern PREMIERE_PATTERN =
-            Pattern.compile("\\bпремьера\\b", Pattern.CASE_INSENSITIVE | Pattern.UNICODE_CASE);
+            Pattern.compile("\\bпремьера\\b",
+                    Pattern.CASE_INSENSITIVE | Pattern.UNICODE_CASE);
 
     private static final List<String> IGNORE_WORDS = List.of(
             "купить билет",
@@ -83,17 +83,22 @@ public abstract class AbstractTheatreParser implements TheatreParser {
                                     + "AppleWebKit/537.36 (KHTML, like Gecko) "
                                     + "Chrome/131.0.0.0 Safari/537.36"
                     )
-                    .header("Accept", "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8")
+                    .header(
+                            "Accept",
+                            "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+                    )
                     .header("Accept-Language", "ru-RU,ru;q=0.9,en;q=0.7")
                     .timeout(25_000)
                     .followRedirects(true)
                     .get();
 
-            List<Performance> performances = parseDocument(document, pageUrl);
+            List<Performance> performances =
+                    parseDocument(document, pageUrl);
 
             if (performances.isEmpty()) {
                 throw new IllegalStateException(
-                        "Парсер не нашёл спектаклей: " + getTheatre().getDisplayName()
+                        "Парсер не нашёл спектаклей: "
+                                + getTheatre().getDisplayName()
                 );
             }
 
@@ -101,14 +106,18 @@ public abstract class AbstractTheatreParser implements TheatreParser {
 
         } catch (IOException e) {
             throw new IllegalStateException(
-                    "Не удалось загрузить афишу: " + getTheatre().getDisplayName()
+                    "Не удалось загрузить афишу: "
+                            + getTheatre().getDisplayName()
                             + ". URL: " + pageUrl,
                     e
             );
         }
     }
 
-    private List<Performance> parseDocument(Document document, String baseUrl) {
+    private List<Performance> parseDocument(
+            Document document,
+            String baseUrl
+    ) {
         Map<String, Performance> found = new LinkedHashMap<>();
 
         Elements anchors = document.select("a[href]");
@@ -125,14 +134,18 @@ public abstract class AbstractTheatreParser implements TheatreParser {
                 continue;
             }
 
-            if (containsAny(href.toLowerCase(Locale.ROOT), IGNORE_URL_PARTS)) {
+            if (containsAny(
+                    href.toLowerCase(Locale.ROOT),
+                    IGNORE_URL_PARTS
+            )) {
                 continue;
             }
 
             Element container = findContainer(anchor);
             String cardText = cleanText(container.text());
 
-            String context = (title + " " + cardText).toLowerCase(Locale.ROOT);
+            String context = (title + " " + cardText)
+                    .toLowerCase(Locale.ROOT);
 
             if (!looksLikeEvent(cardText, context, href)) {
                 continue;
@@ -147,7 +160,8 @@ public abstract class AbstractTheatreParser implements TheatreParser {
             List<String> dates = extractDates(cardText);
             String dateTime = dates.isEmpty() ? "" : dates.get(0);
 
-            boolean premiere = PREMIERE_PATTERN.matcher(cardText).find();
+            boolean premiere =
+                    PREMIERE_PATTERN.matcher(cardText).find();
 
             String eventId = createStableId(
                     getTheatre().name(),
@@ -198,7 +212,10 @@ public abstract class AbstractTheatreParser implements TheatreParser {
         return container;
     }
 
-    private String extractTitle(Element container, String fallbackTitle) {
+    private String extractTitle(
+            Element container,
+            String fallbackTitle
+    ) {
         Element heading = container.selectFirst("h1, h2, h3, h4");
 
         if (heading == null) {
@@ -214,16 +231,27 @@ public abstract class AbstractTheatreParser implements TheatreParser {
         return headingText;
     }
 
-    private boolean looksLikeEvent(String cardText, String context, String href) {
+    private boolean looksLikeEvent(
+            String cardText,
+            String context,
+            String href
+    ) {
         boolean hasDate = DATE_PATTERN.matcher(cardText).find();
-        boolean hasPremiere = PREMIERE_PATTERN.matcher(cardText).find();
+        boolean hasPremiere =
+                PREMIERE_PATTERN.matcher(cardText).find();
         boolean hasEventWord = containsAny(context, EVENT_WORDS);
 
         String lowerHref = href.toLowerCase(Locale.ROOT);
 
         boolean hasEventUrlWord = containsAny(
                 lowerHref,
-                List.of("performance", "spectacle", "event", "repertoire", "show")
+                List.of(
+                        "performance",
+                        "spectacle",
+                        "event",
+                        "repertoire",
+                        "show"
+                )
         );
 
         return hasDate || hasPremiere || hasEventWord || hasEventUrlWord;
@@ -250,25 +278,33 @@ public abstract class AbstractTheatreParser implements TheatreParser {
         if (lower.contains("балет")) {
             return "Балет";
         }
+
         if (lower.contains("опера")) {
             return "Опера";
         }
+
         if (lower.contains("оперетта")) {
             return "Оперетта";
         }
+
         if (lower.contains("мюзикл")) {
             return "Мюзикл";
         }
+
         if (lower.contains("комедия")) {
             return "Комедия";
         }
+
         if (lower.contains("драма")) {
             return "Драма";
         }
+
         if (lower.contains("трагедия")) {
             return "Трагедия";
         }
-        if (lower.contains("спектакль") || lower.contains("постановка")) {
+
+        if (lower.contains("спектакль")
+                || lower.contains("постановка")) {
             return "Спектакль";
         }
 
@@ -285,7 +321,10 @@ public abstract class AbstractTheatreParser implements TheatreParser {
         return !containsAny(lower, IGNORE_WORDS);
     }
 
-    private boolean isSameSite(String baseUrl, String candidateUrl) {
+    private boolean isSameSite(
+            String baseUrl,
+            String candidateUrl
+    ) {
         try {
             String baseHost = new URI(baseUrl).getHost();
             String candidateHost = new URI(candidateUrl).getHost();
@@ -294,15 +333,17 @@ public abstract class AbstractTheatreParser implements TheatreParser {
                 return false;
             }
 
-            return normalizeHost(baseHost).equals(normalizeHost(candidateHost));
+            return normalizeHost(baseHost)
+                    .equals(normalizeHost(candidateHost));
 
-        } catch (URISyntaxException e) {
+        } catch (URISyntaxException | IllegalArgumentException e) {
             return false;
         }
     }
 
     private String normalizeHost(String host) {
-        return host.toLowerCase(Locale.ROOT).replaceFirst("^www\\.", "");
+        return host.toLowerCase(Locale.ROOT)
+                .replaceFirst("^www\\.", "");
     }
 
     private String resolveUrl(String baseUrl, String href) {
@@ -310,19 +351,35 @@ public abstract class AbstractTheatreParser implements TheatreParser {
             return null;
         }
 
+        String normalizedHref = href.trim();
+
         try {
+            URI reference = new URI(normalizedHref);
+
+            // Пропускаем ссылки с неподдерживаемыми схемами:
+            // tel:, mailto:, javascript:, data: и т.д.
+            if (reference.isAbsolute()) {
+                String scheme = reference.getScheme();
+
+                if (!"http".equalsIgnoreCase(scheme)
+                        && !"https".equalsIgnoreCase(scheme)) {
+                    return null;
+                }
+            }
+
             URI base = new URI(baseUrl);
-            URI resolved = base.resolve(href.trim());
+            URI resolved = base.resolve(reference);
 
-            String result = resolved.toString();
+            String resultScheme = resolved.getScheme();
 
-            if (result.startsWith("javascript:") || result.startsWith("mailto:")) {
+            if (!"http".equalsIgnoreCase(resultScheme)
+                    && !"https".equalsIgnoreCase(resultScheme)) {
                 return null;
             }
 
-            return result;
+            return resolved.toString();
 
-        } catch (URISyntaxException e) {
+        } catch (URISyntaxException | IllegalArgumentException e) {
             return null;
         }
     }
@@ -345,7 +402,11 @@ public abstract class AbstractTheatreParser implements TheatreParser {
                 .trim();
     }
 
-    private String createStableId(String theatreKey, String title, String url) {
+    private String createStableId(
+            String theatreKey,
+            String title,
+            String url
+    ) {
         String normalizedUrl = url.split("\\?", 2)[0];
 
         String raw = theatreKey
@@ -356,7 +417,9 @@ public abstract class AbstractTheatreParser implements TheatreParser {
 
         try {
             MessageDigest digest = MessageDigest.getInstance("SHA-256");
-            byte[] hash = digest.digest(raw.getBytes(StandardCharsets.UTF_8));
+            byte[] hash = digest.digest(
+                    raw.getBytes(StandardCharsets.UTF_8)
+            );
 
             StringBuilder result = new StringBuilder();
 
@@ -367,7 +430,10 @@ public abstract class AbstractTheatreParser implements TheatreParser {
             return result.toString();
 
         } catch (NoSuchAlgorithmException e) {
-            throw new IllegalStateException("SHA-256 недоступен", e);
+            throw new IllegalStateException(
+                    "SHA-256 недоступен",
+                    e
+            );
         }
     }
 }
