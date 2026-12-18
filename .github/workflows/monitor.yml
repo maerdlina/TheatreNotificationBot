@@ -43,6 +43,8 @@ jobs:
       - name: Save updated snapshot
         if: always()
         run: |
+          echo "Checking snapshot..."
+
           if [ ! -f storage/snapshot.json ]; then
             echo "Snapshot file does not exist; skipping"
             exit 0
@@ -51,11 +53,14 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add -f storage/snapshot.json
+          git add -f -- storage/snapshot.json
+
+          echo "Git status:"
+          git status --short
 
           if git diff --cached --quiet; then
             echo "Snapshot has not changed"
           else
             git commit -m "Update theatre snapshot"
-            git push
+            git push origin main
           fi
