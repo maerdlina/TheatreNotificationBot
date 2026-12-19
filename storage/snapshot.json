@@ -2,6 +2,28 @@
   "theatres" : {
     "OPERETTA" : {
       "performances" : [ {
+        "title" : "ВЕСЕЛАЯ ВДОВА",
+        "category" : "Оперетта",
+        "dateTime" : "",
+        "seats" : null,
+        "minPrice" : null,
+        "maxPrice" : null,
+        "url" : "https://mosoperetta.ru/repertuar/veselaya-vdova-2/",
+        "premiere" : false,
+        "performanceKey" : "веселаявдова|",
+        "titleKey" : "веселаявдова"
+      }, {
+        "title" : "ДЖЕЙН ЭЙР",
+        "category" : "Мюзикл",
+        "dateTime" : "",
+        "seats" : null,
+        "minPrice" : null,
+        "maxPrice" : null,
+        "url" : "https://mosoperetta.ru/repertuar/dzhejn-ejr-2/",
+        "premiere" : false,
+        "performanceKey" : "джейнэйр|",
+        "titleKey" : "джейнэйр"
+      }, {
         "title" : "ЗОЛУШКА",
         "category" : "Мюзикл",
         "dateTime" : "",
@@ -13,6 +35,17 @@
         "performanceKey" : "золушка|",
         "titleKey" : "золушка"
       }, {
+        "title" : "КАПРИЗ ИМПЕРАТРИЦЫ",
+        "category" : "Мюзикл",
+        "dateTime" : "",
+        "seats" : null,
+        "minPrice" : null,
+        "maxPrice" : null,
+        "url" : "https://mosoperetta.ru/repertuar/kapriz-imperatricy-2/",
+        "premiere" : false,
+        "performanceKey" : "капризимператрицы|",
+        "titleKey" : "капризимператрицы"
+      }, {
         "title" : "КНЯЗЬ СЕРЕБРЯНЫЙ",
         "category" : "Мюзикл",
         "dateTime" : "",
@@ -23,6 +56,17 @@
         "premiere" : false,
         "performanceKey" : "князьсеребряный|",
         "titleKey" : "князьсеребряный"
+      }, {
+        "title" : "КОРОЛЕВА ЧАРДАША",
+        "category" : "Оперетта",
+        "dateTime" : "",
+        "seats" : null,
+        "minPrice" : null,
+        "maxPrice" : null,
+        "url" : "https://mosoperetta.ru/repertuar/koroleva-chardasha-2/",
+        "premiere" : false,
+        "performanceKey" : "королевачардаша|",
+        "titleKey" : "королевачардаша"
       }, {
         "title" : "КОРОЛЬ АРТУР",
         "category" : "Мюзикл",
@@ -46,6 +90,17 @@
         "performanceKey" : "куртизанка|",
         "titleKey" : "куртизанка"
       }, {
+        "title" : "ЛЕТУЧАЯ МЫШЬ",
+        "category" : "Оперетта",
+        "dateTime" : "",
+        "seats" : null,
+        "minPrice" : null,
+        "maxPrice" : null,
+        "url" : "https://mosoperetta.ru/repertuar/letuchaya-mysh-2/",
+        "premiere" : false,
+        "performanceKey" : "летучаямышь|",
+        "titleKey" : "летучаямышь"
+      }, {
         "title" : "МИСТЕР ИКС",
         "category" : "Оперетта",
         "dateTime" : "",
@@ -67,6 +122,17 @@
         "premiere" : false,
         "performanceKey" : "ромеоvsджульетта|",
         "titleKey" : "ромеоvsджульетта"
+      }, {
+        "title" : "СЕРДЦЕ ФРАНКЕНШТЕЙНА",
+        "category" : "Мюзикл",
+        "dateTime" : "",
+        "seats" : null,
+        "minPrice" : null,
+        "maxPrice" : null,
+        "url" : "https://mosoperetta.ru/repertuar/serdce-frankenshtejna1/",
+        "premiere" : false,
+        "performanceKey" : "сердцефранкенштейна|",
+        "titleKey" : "сердцефранкенштейна"
       }, {
         "title" : "СОБАКА НА СЕНЕ",
         "category" : "Мюзикл",
@@ -107,7 +173,7 @@
         "seats" : null,
         "minPrice" : null,
         "maxPrice" : null,
-        "url" : "https://mosoperetta.ru/repertuar/veselaya-vdova-2/",
+        "url" : "https://www.mosoperetta.ru/repertuar/veselaya-vdova-2/",
         "premiere" : false,
         "performanceKey" : "веселаявдова|03012027",
         "titleKey" : "веселаявдова"
@@ -140,7 +206,7 @@
         "seats" : null,
         "minPrice" : null,
         "maxPrice" : null,
-        "url" : "https://mosoperetta.ru/repertuar/kapriz-imperatricy-2/",
+        "url" : "https://www.mosoperetta.ru/repertuar/kapriz-imperatricy-2/",
         "premiere" : false,
         "performanceKey" : "капризимператрицы|06012027",
         "titleKey" : "капризимператрицы"
@@ -162,7 +228,7 @@
         "seats" : null,
         "minPrice" : null,
         "maxPrice" : null,
-        "url" : "https://mosoperetta.ru/repertuar/letuchaya-mysh-2/",
+        "url" : "https://www.mosoperetta.ru/repertuar/letuchaya-mysh-2/",
         "premiere" : false,
         "performanceKey" : "летучаямышь|07012027",
         "titleKey" : "летучаямышь"
@@ -184,7 +250,7 @@
         "seats" : null,
         "minPrice" : null,
         "maxPrice" : null,
-        "url" : "https://mosoperetta.ru/repertuar/dzhejn-ejr-2/",
+        "url" : "https://www.mosoperetta.ru/repertuar/dzhejn-ejr-2/",
         "premiere" : false,
         "performanceKey" : "джейнэйр|08012027",
         "titleKey" : "джейнэйр"
@@ -206,7 +272,7 @@
         "seats" : null,
         "minPrice" : null,
         "maxPrice" : null,
-        "url" : "https://mosoperetta.ru/repertuar/koroleva-chardasha-2/",
+        "url" : "https://www.mosoperetta.ru/repertuar/koroleva-chardasha-2/",
         "premiere" : false,
         "performanceKey" : "королевачардаша|09012027",
         "titleKey" : "королевачардаша"
@@ -239,53 +305,53 @@
         "seats" : null,
         "minPrice" : null,
         "maxPrice" : null,
-        "url" : "https://mosoperetta.ru/repertuar/serdce-frankenshtejna1/",
+        "url" : "https://www.mosoperetta.ru/repertuar/serdce-frankenshtejna1/",
         "premiere" : false,
         "performanceKey" : "сердцефранкенштейна|10012027",
         "titleKey" : "сердцефранкенштейна"
       }, {
         "title" : "ГРАФ ОРЛОВ",
         "category" : null,
-        "dateTime" : "19 Декабря 2026",
+        "dateTime" : "20 Декабря 2026",
         "seats" : null,
         "minPrice" : null,
         "maxPrice" : null,
         "url" : "https://mosoperetta.ru/repertuar/graf-orlov1/",
         "premiere" : false,
-        "performanceKey" : "графорлов|19декабря2026",
+        "performanceKey" : "графорлов|20декабря2026",
         "titleKey" : "графорлов"
       }, {
         "title" : "Состав",
         "category" : null,
-        "dateTime" : "19 Декабря 2026",
+        "dateTime" : "20 Декабря 2026",
         "seats" : null,
         "minPrice" : null,
         "maxPrice" : null,
-        "url" : "https://mosoperetta.ru/index.php/tools/packages/theater_managment/staff?id=5006&title=%D0%93%D0%A0%D0%90%D0%A4+%D0%9E%D0%A0%D0%9B%D0%9E%D0%92",
+        "url" : "https://mosoperetta.ru/index.php/tools/packages/theater_managment/staff?id=5007&title=%D0%93%D0%A0%D0%90%D0%A4+%D0%9E%D0%A0%D0%9B%D0%9E%D0%92",
         "premiere" : false,
-        "performanceKey" : "состав|19декабря2026",
+        "performanceKey" : "состав|20декабря2026",
         "titleKey" : "состав"
       }, {
         "title" : "ВСЕ ДЕЛО В ШЛЯПКЕ",
         "category" : null,
-        "dateTime" : "19 Декабря 2026",
+        "dateTime" : "20 Декабря 2026",
         "seats" : null,
         "minPrice" : null,
         "maxPrice" : null,
         "url" : "https://mosoperetta.ru/repertuar/vse-delo-v-shlyapke/",
         "premiere" : false,
-        "performanceKey" : "вседеловшляпке|19декабря2026",
+        "performanceKey" : "вседеловшляпке|20декабря2026",
         "titleKey" : "вседеловшляпке"
       }, {
         "title" : "Ближайшие спектакли:",
         "category" : "Оперетта",
-        "dateTime" : "19 Декабря 2026",
+        "dateTime" : "20 Декабря 2026",
         "seats" : null,
         "minPrice" : null,
         "maxPrice" : null,
         "url" : "https://mosoperetta.ru/",
         "premiere" : false,
-        "performanceKey" : "ближайшиеспектакли|19декабря2026",
+        "performanceKey" : "ближайшиеспектакли|20декабря2026",
         "titleKey" : "ближайшиеспектакли"
       } ],
       "premiereKeys" : [ ]
