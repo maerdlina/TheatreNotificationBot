@@ -101,17 +101,6 @@
         "performanceKey" : "030120271300|03012027",
         "titleKey" : "030120271300"
       }, {
-        "title" : "ВЕСЕЛАЯ ВДОВА",
-        "category" : null,
-        "dateTime" : "03.01.2027",
-        "seats" : null,
-        "minPrice" : null,
-        "maxPrice" : null,
-        "url" : "https://mosoperetta.ru/repertuar/veselaya-vdova-2/",
-        "premiere" : false,
-        "performanceKey" : "веселаявдова|03012027",
-        "titleKey" : "веселаявдова"
-      }, {
         "title" : "03.01.2027 18:00",
         "category" : null,
         "dateTime" : "03.01.2027",
@@ -261,21 +250,10 @@
         "seats" : null,
         "minPrice" : null,
         "maxPrice" : null,
-        "url" : "https://mosoperetta.ru/index.php/tools/packages/theater_managment/staff?id=5007&title=%D0%93%D0%A0%D0%90%D0%A4+%D0%9E%D0%A0%D0%9B%D0%9E%D0%92",
+        "url" : "https://mosoperetta.ru/index.php/tools/packages/theater_managment/staff?id=5008&title=%D0%93%D0%A0%D0%90%D0%A4+%D0%9E%D0%A0%D0%9B%D0%9E%D0%92",
         "premiere" : false,
         "performanceKey" : "состав|20декабря2026",
         "titleKey" : "состав"
-      }, {
-        "title" : "ВСЕ ДЕЛО В ШЛЯПКЕ",
-        "category" : null,
-        "dateTime" : "20 Декабря 2026",
-        "seats" : null,
-        "minPrice" : null,
-        "maxPrice" : null,
-        "url" : "https://mosoperetta.ru/repertuar/vse-delo-v-shlyapke/",
-        "premiere" : false,
-        "performanceKey" : "вседеловшляпке|20декабря2026",
-        "titleKey" : "вседеловшляпке"
       }, {
         "title" : "Ближайшие спектакли:",
         "category" : "Оперетта",
@@ -287,6 +265,28 @@
         "premiere" : false,
         "performanceKey" : "ближайшиеспектакли|20декабря2026",
         "titleKey" : "ближайшиеспектакли"
+      }, {
+        "title" : "АННА КАРЕНИНА",
+        "category" : null,
+        "dateTime" : "22 Декабря 2026",
+        "seats" : null,
+        "minPrice" : null,
+        "maxPrice" : null,
+        "url" : "https://mosoperetta.ru/repertuar/anna-karenina1/",
+        "premiere" : false,
+        "performanceKey" : "аннакаренина|22декабря2026",
+        "titleKey" : "аннакаренина"
+      }, {
+        "title" : "ВЕСЕЛАЯ ВДОВА",
+        "category" : null,
+        "dateTime" : "3 Января 2027",
+        "seats" : null,
+        "minPrice" : null,
+        "maxPrice" : null,
+        "url" : "https://mosoperetta.ru/repertuar/veselaya-vdova-2/",
+        "premiere" : false,
+        "performanceKey" : "веселаявдова|3января2027",
+        "titleKey" : "веселаявдова"
       } ],
       "premiereKeys" : [ ]
     },
