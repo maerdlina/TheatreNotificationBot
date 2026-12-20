@@ -303,50 +303,6 @@
         "performanceKey" : "гастролив2026году|",
         "titleKey" : "гастролив2026году"
       }, {
-        "title" : "14 ДЕКАБРЯ В.Р. Мединский",
-        "category" : null,
-        "dateTime" : "",
-        "seats" : null,
-        "minPrice" : null,
-        "maxPrice" : null,
-        "url" : "https://www.maly.ru/spectacle/view?name=14dekabrya",
-        "premiere" : false,
-        "performanceKey" : "14декабряврмединский|",
-        "titleKey" : "14декабряврмединский"
-      }, {
-        "title" : "БУРАТИНО А.Н. Толстой",
-        "category" : "Спектакль",
-        "dateTime" : "",
-        "seats" : null,
-        "minPrice" : null,
-        "maxPrice" : null,
-        "url" : "https://www.maly.ru/spectacle/view?name=buratino",
-        "premiere" : false,
-        "performanceKey" : "буратиноантолстой|",
-        "titleKey" : "буратиноантолстой"
-      }, {
-        "title" : "ЖЕНИТЬБА Н.В. Гоголь",
-        "category" : "Спектакль",
-        "dateTime" : "",
-        "seats" : null,
-        "minPrice" : null,
-        "maxPrice" : null,
-        "url" : "https://www.maly.ru/spectacle/view?name=zhenitba",
-        "premiere" : false,
-        "performanceKey" : "женитьбанвгоголь|",
-        "titleKey" : "женитьбанвгоголь"
-      }, {
-        "title" : "Творческий вечер народной артистки России Елены Харитоновой",
-        "category" : null,
-        "dateTime" : "",
-        "seats" : null,
-        "minPrice" : null,
-        "maxPrice" : null,
-        "url" : "https://www.maly.ru/spectacle/view?name=haritonova",
-        "premiere" : false,
-        "performanceKey" : "творческийвечернароднойартисткироссииеленыхаритоновой|",
-        "titleKey" : "творческийвечернароднойартисткироссииеленыхаритоновой"
-      }, {
         "title" : "СВАДЬБА КРЕЧИНСКОГО А. Колкер",
         "category" : null,
         "dateTime" : "",
@@ -624,24 +580,24 @@
       }, {
         "title" : "2026 год",
         "category" : "Балет",
-        "dateTime" : "20 декабря 2026",
+        "dateTime" : "22 декабря 2026",
         "seats" : null,
         "minPrice" : null,
         "maxPrice" : null,
         "url" : "https://www.maly.ru/afisha",
         "premiere" : false,
-        "performanceKey" : "2026год|20декабря2026",
+        "performanceKey" : "2026год|22декабря2026",
         "titleKey" : "2026год"
       }, {
         "title" : "Архив афиш",
         "category" : "Балет",
-        "dateTime" : "20 декабря 2026",
+        "dateTime" : "22 декабря 2026",
         "seats" : null,
         "minPrice" : null,
         "maxPrice" : null,
         "url" : "https://www.maly.ru/afisha-month",
         "premiere" : false,
-        "performanceKey" : "архивафиш|20декабря2026",
+        "performanceKey" : "архивафиш|22декабря2026",
         "titleKey" : "архивафиш"
       }, {
         "title" : "В ПОИСКАХ ВЕСНЫ",
