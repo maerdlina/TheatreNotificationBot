@@ -233,39 +233,6 @@
         "performanceKey" : "сердцефранкенштейна|10012027",
         "titleKey" : "сердцефранкенштейна"
       }, {
-        "title" : "ГРАФ ОРЛОВ",
-        "category" : null,
-        "dateTime" : "20 Декабря 2026",
-        "seats" : null,
-        "minPrice" : null,
-        "maxPrice" : null,
-        "url" : "https://mosoperetta.ru/repertuar/graf-orlov1/",
-        "premiere" : false,
-        "performanceKey" : "графорлов|20декабря2026",
-        "titleKey" : "графорлов"
-      }, {
-        "title" : "Состав",
-        "category" : null,
-        "dateTime" : "20 Декабря 2026",
-        "seats" : null,
-        "minPrice" : null,
-        "maxPrice" : null,
-        "url" : "https://mosoperetta.ru/index.php/tools/packages/theater_managment/staff?id=5008&title=%D0%93%D0%A0%D0%90%D0%A4+%D0%9E%D0%A0%D0%9B%D0%9E%D0%92",
-        "premiere" : false,
-        "performanceKey" : "состав|20декабря2026",
-        "titleKey" : "состав"
-      }, {
-        "title" : "Ближайшие спектакли:",
-        "category" : "Оперетта",
-        "dateTime" : "20 Декабря 2026",
-        "seats" : null,
-        "minPrice" : null,
-        "maxPrice" : null,
-        "url" : "https://mosoperetta.ru/",
-        "premiere" : false,
-        "performanceKey" : "ближайшиеспектакли|20декабря2026",
-        "titleKey" : "ближайшиеспектакли"
-      }, {
         "title" : "АННА КАРЕНИНА",
         "category" : null,
         "dateTime" : "22 Декабря 2026",
@@ -276,6 +243,28 @@
         "premiere" : false,
         "performanceKey" : "аннакаренина|22декабря2026",
         "titleKey" : "аннакаренина"
+      }, {
+        "title" : "Состав",
+        "category" : null,
+        "dateTime" : "22 Декабря 2026",
+        "seats" : null,
+        "minPrice" : null,
+        "maxPrice" : null,
+        "url" : "https://mosoperetta.ru/index.php/tools/packages/theater_managment/staff?id=5009&title=%D0%90%D0%9D%D0%9D%D0%90+%D0%9A%D0%90%D0%A0%D0%95%D0%9D%D0%98%D0%9D%D0%90",
+        "premiere" : false,
+        "performanceKey" : "состав|22декабря2026",
+        "titleKey" : "состав"
+      }, {
+        "title" : "Ближайшие спектакли:",
+        "category" : "Оперетта",
+        "dateTime" : "22 Декабря 2026",
+        "seats" : null,
+        "minPrice" : null,
+        "maxPrice" : null,
+        "url" : "https://mosoperetta.ru/",
+        "premiere" : false,
+        "performanceKey" : "ближайшиеспектакли|22декабря2026",
+        "titleKey" : "ближайшиеспектакли"
       }, {
         "title" : "ВЕСЕЛАЯ ВДОВА",
         "category" : null,
