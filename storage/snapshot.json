@@ -292,39 +292,6 @@
         "performanceKey" : "гастролив2026году|",
         "titleKey" : "гастролив2026году"
       }, {
-        "title" : "СОБАЧЬЕ СЕРДЦЕ М.А. Булгаков",
-        "category" : null,
-        "dateTime" : "",
-        "seats" : null,
-        "minPrice" : null,
-        "maxPrice" : null,
-        "url" : "https://www.maly.ru/spectacle/view?name=sobachjeserdce",
-        "premiere" : false,
-        "performanceKey" : "собачьесердцемабулгаков|",
-        "titleKey" : "собачьесердцемабулгаков"
-      }, {
-        "title" : "ТАЙНЫ МАДРИДСКОГО ДВОРА Э.Скриб, Е.Легуве",
-        "category" : null,
-        "dateTime" : "",
-        "seats" : null,
-        "minPrice" : null,
-        "maxPrice" : null,
-        "url" : "https://www.maly.ru/spectacle/view?name=madridsecret",
-        "premiere" : false,
-        "performanceKey" : "тайнымадридскогодвораэскрибелегуве|",
-        "titleKey" : "тайнымадридскогодвораэскрибелегуве"
-      }, {
-        "title" : "ПЕСОЧНЫЙ ЧЕЛОВЕК Э.Т.А. Гофман",
-        "category" : null,
-        "dateTime" : "",
-        "seats" : null,
-        "minPrice" : null,
-        "maxPrice" : null,
-        "url" : "https://www.maly.ru/spectacle/view?name=sandman",
-        "premiere" : false,
-        "performanceKey" : "песочныйчеловекэтагофман|",
-        "titleKey" : "песочныйчеловекэтагофман"
-      }, {
         "title" : "ГОСПОДА ГОЛОВЛЁВЫ М.Е. Салтыков-Щедрин",
         "category" : null,
         "dateTime" : "",
@@ -457,6 +424,17 @@
         "performanceKey" : "вчужомпирупохмельеаностровский|",
         "titleKey" : "вчужомпирупохмельеаностровский"
       }, {
+        "title" : "ПЕСОЧНЫЙ ЧЕЛОВЕК Э.Т.А. Гофман",
+        "category" : null,
+        "dateTime" : "",
+        "seats" : null,
+        "minPrice" : null,
+        "maxPrice" : null,
+        "url" : "https://www.maly.ru/spectacle/view?name=sandman",
+        "premiere" : false,
+        "performanceKey" : "песочныйчеловекэтагофман|",
+        "titleKey" : "песочныйчеловекэтагофман"
+      }, {
         "title" : "БРОДСКИЙ. ХОРЕОДРАМА",
         "category" : "Балет",
         "dateTime" : "",
@@ -547,24 +525,24 @@
       }, {
         "title" : "2026 год",
         "category" : "Балет",
-        "dateTime" : "23 декабря 2026",
+        "dateTime" : "24 декабря 2026",
         "seats" : null,
         "minPrice" : null,
         "maxPrice" : null,
         "url" : "https://www.maly.ru/afisha",
         "premiere" : false,
-        "performanceKey" : "2026год|23декабря2026",
+        "performanceKey" : "2026год|24декабря2026",
         "titleKey" : "2026год"
       }, {
         "title" : "Архив афиш",
         "category" : "Балет",
-        "dateTime" : "23 декабря 2026",
+        "dateTime" : "24 декабря 2026",
         "seats" : null,
         "minPrice" : null,
         "maxPrice" : null,
         "url" : "https://www.maly.ru/afisha-month",
         "premiere" : false,
-        "performanceKey" : "архивафиш|23декабря2026",
+        "performanceKey" : "архивафиш|24декабря2026",
         "titleKey" : "архивафиш"
       }, {
         "title" : "В ПОИСКАХ ВЕСНЫ",
@@ -1099,7 +1077,7 @@
         "performanceKey" : "гдоницеттилючиядиламмермуроперавдвухдействияхпродолжительность2часа30минутсоднимантрактом|",
         "titleKey" : "гдоницеттилючиядиламмермуроперавдвухдействияхпродолжительность2часа30минутсоднимантрактом"
       }, {
-        "title" : "Нелюбовь Спектакль камерного хора 1 час (без антракта)",
+        "title" : "Д. Лэнг Нелюбовь Спектакль камерного хора 1 час (без антракта)",
         "category" : "Спектакль",
         "dateTime" : "",
         "seats" : null,
@@ -1107,8 +1085,8 @@
         "maxPrice" : null,
         "url" : "https://novayaopera.ru/plays/concert/nelyubov/",
         "premiere" : false,
-        "performanceKey" : "нелюбовьспектаклькамерногохора1часбезантракта|",
-        "titleKey" : "нелюбовьспектаклькамерногохора1часбезантракта"
+        "performanceKey" : "длэнгнелюбовьспектаклькамерногохора1часбезантракта|",
+        "titleKey" : "длэнгнелюбовьспектаклькамерногохора1часбезантракта"
       }, {
         "title" : "Н.А. Римский-Корсаков Царская невеста Опера в двух действиях 2 часа 50 минут (с одним антрактом)",
         "category" : "Опера",
