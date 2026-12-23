@@ -266,16 +266,16 @@
         "performanceKey" : "ближайшиеспектакли|23декабря2026",
         "titleKey" : "ближайшиеспектакли"
       }, {
-        "title" : "26.12.2026 19:00",
+        "title" : "23.12.2026 19:00",
         "category" : null,
-        "dateTime" : "26.12.2026",
+        "dateTime" : "23.12.2026",
         "seats" : null,
         "minPrice" : null,
         "maxPrice" : null,
-        "url" : "https://mosoperetta.ru/index.php/tools/packages/theater_managment/staff?id=5014&title=%D0%90%D0%9D%D0%9D%D0%90+%D0%9A%D0%90%D0%A0%D0%95%D0%9D%D0%98%D0%9D%D0%90",
+        "url" : "https://mosoperetta.ru/index.php/tools/packages/theater_managment/staff?id=5010&title=%D0%90%D0%9D%D0%9D%D0%90+%D0%9A%D0%90%D0%A0%D0%95%D0%9D%D0%98%D0%9D%D0%90",
         "premiere" : false,
-        "performanceKey" : "261220261900|26122026",
-        "titleKey" : "261220261900"
+        "performanceKey" : "231220261900|23122026",
+        "titleKey" : "231220261900"
       }, {
         "title" : "ВЕСЕЛАЯ ВДОВА",
         "category" : null,
@@ -313,39 +313,6 @@
         "premiere" : false,
         "performanceKey" : "гастролив2026году|",
         "titleKey" : "гастролив2026году"
-      }, {
-        "title" : "СВАДЬБА КРЕЧИНСКОГО А. Колкер",
-        "category" : null,
-        "dateTime" : "",
-        "seats" : null,
-        "minPrice" : null,
-        "maxPrice" : null,
-        "url" : "https://www.maly.ru/spectacle/view?name=krechinskiy",
-        "premiere" : false,
-        "performanceKey" : "свадьбакречинскогоаколкер|",
-        "titleKey" : "свадьбакречинскогоаколкер"
-      }, {
-        "title" : "ВОСЕМЬ ЛЮБЯЩИХ ЖЕНЩИН Робер Тома",
-        "category" : null,
-        "dateTime" : "",
-        "seats" : null,
-        "minPrice" : null,
-        "maxPrice" : null,
-        "url" : "https://www.maly.ru/spectacle/view?name=eightwomen",
-        "premiere" : false,
-        "performanceKey" : "восемьлюбящихженщинробертома|",
-        "titleKey" : "восемьлюбящихженщинробертома"
-      }, {
-        "title" : "БЕЗЗАБОТНЫЕ С. Цвейг",
-        "category" : "Спектакль",
-        "dateTime" : "",
-        "seats" : null,
-        "minPrice" : null,
-        "maxPrice" : null,
-        "url" : "https://www.maly.ru/spectacle/view?name=bezzabotnye",
-        "premiere" : false,
-        "performanceKey" : "беззаботныесцвейг|",
-        "titleKey" : "беззаботныесцвейг"
       }, {
         "title" : "СОБАЧЬЕ СЕРДЦЕ М.А. Булгаков",
         "category" : null,
@@ -523,6 +490,17 @@
         "performanceKey" : "бродскийхореодрама|",
         "titleKey" : "бродскийхореодрама"
       }, {
+        "title" : "СВАДЬБА КРЕЧИНСКОГО А. Колкер",
+        "category" : null,
+        "dateTime" : "",
+        "seats" : null,
+        "minPrice" : null,
+        "maxPrice" : null,
+        "url" : "https://www.maly.ru/spectacle/view?name=krechinskiy",
+        "premiere" : false,
+        "performanceKey" : "свадьбакречинскогоаколкер|",
+        "titleKey" : "свадьбакречинскогоаколкер"
+      }, {
         "title" : "МАЛЕНЬКИЕ ТРАГЕДИИ А.С. Пушкин",
         "category" : null,
         "dateTime" : "",
@@ -591,24 +569,24 @@
       }, {
         "title" : "2026 год",
         "category" : "Балет",
-        "dateTime" : "22 декабря 2026",
+        "dateTime" : "23 декабря 2026",
         "seats" : null,
         "minPrice" : null,
         "maxPrice" : null,
         "url" : "https://www.maly.ru/afisha",
         "premiere" : false,
-        "performanceKey" : "2026год|22декабря2026",
+        "performanceKey" : "2026год|23декабря2026",
         "titleKey" : "2026год"
       }, {
         "title" : "Архив афиш",
         "category" : "Балет",
-        "dateTime" : "22 декабря 2026",
+        "dateTime" : "23 декабря 2026",
         "seats" : null,
         "minPrice" : null,
         "maxPrice" : null,
         "url" : "https://www.maly.ru/afisha-month",
         "premiere" : false,
-        "performanceKey" : "архивафиш|22декабря2026",
+        "performanceKey" : "архивафиш|23декабря2026",
         "titleKey" : "архивафиш"
       }, {
         "title" : "В ПОИСКАХ ВЕСНЫ",
