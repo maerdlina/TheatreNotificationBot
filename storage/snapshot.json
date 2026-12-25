@@ -224,80 +224,36 @@
       }, {
         "title" : "АННА КАРЕНИНА",
         "category" : null,
-        "dateTime" : "25 Декабря 2026",
+        "dateTime" : "26 Декабря 2026",
         "seats" : null,
         "minPrice" : null,
         "maxPrice" : null,
         "url" : "https://mosoperetta.ru/repertuar/anna-karenina1/",
         "premiere" : false,
-        "performanceKey" : "аннакаренина|25декабря2026",
+        "performanceKey" : "аннакаренина|26декабря2026",
         "titleKey" : "аннакаренина"
       }, {
         "title" : "Состав",
         "category" : null,
-        "dateTime" : "25 Декабря 2026",
-        "seats" : null,
-        "minPrice" : null,
-        "maxPrice" : null,
-        "url" : "https://mosoperetta.ru/index.php/tools/packages/theater_managment/staff?id=5012&title=%D0%90%D0%9D%D0%9D%D0%90+%D0%9A%D0%90%D0%A0%D0%95%D0%9D%D0%98%D0%9D%D0%90",
-        "premiere" : false,
-        "performanceKey" : "состав|25декабря2026",
-        "titleKey" : "состав"
-      }, {
-        "title" : "Ближайшие спектакли:",
-        "category" : "Оперетта",
-        "dateTime" : "25 Декабря 2026",
-        "seats" : null,
-        "minPrice" : null,
-        "maxPrice" : null,
-        "url" : "https://mosoperetta.ru/",
-        "premiere" : false,
-        "performanceKey" : "ближайшиеспектакли|25декабря2026",
-        "titleKey" : "ближайшиеспектакли"
-      }, {
-        "title" : "26.12.2026 14:00",
-        "category" : null,
-        "dateTime" : "26.12.2026",
+        "dateTime" : "26 Декабря 2026",
         "seats" : null,
         "minPrice" : null,
         "maxPrice" : null,
         "url" : "https://mosoperetta.ru/index.php/tools/packages/theater_managment/staff?id=5013&title=%D0%90%D0%9D%D0%9D%D0%90+%D0%9A%D0%90%D0%A0%D0%95%D0%9D%D0%98%D0%9D%D0%90",
         "premiere" : false,
-        "performanceKey" : "261220261400|26122026",
-        "titleKey" : "261220261400"
+        "performanceKey" : "состав|26декабря2026",
+        "titleKey" : "состав"
       }, {
-        "title" : "26.12.2026 19:00",
-        "category" : null,
-        "dateTime" : "26.12.2026",
+        "title" : "Ближайшие спектакли:",
+        "category" : "Оперетта",
+        "dateTime" : "26 Декабря 2026",
         "seats" : null,
         "minPrice" : null,
         "maxPrice" : null,
-        "url" : "https://mosoperetta.ru/index.php/tools/packages/theater_managment/staff?id=5014&title=%D0%90%D0%9D%D0%9D%D0%90+%D0%9A%D0%90%D0%A0%D0%95%D0%9D%D0%98%D0%9D%D0%90",
+        "url" : "https://mosoperetta.ru/",
         "premiere" : false,
-        "performanceKey" : "261220261900|26122026",
-        "titleKey" : "261220261900"
-      }, {
-        "title" : "27.12.2026 14:00",
-        "category" : null,
-        "dateTime" : "27.12.2026",
-        "seats" : null,
-        "minPrice" : null,
-        "maxPrice" : null,
-        "url" : "https://mosoperetta.ru/index.php/tools/packages/theater_managment/staff?id=5015&title=%D0%90%D0%9D%D0%9D%D0%90+%D0%9A%D0%90%D0%A0%D0%95%D0%9D%D0%98%D0%9D%D0%90",
-        "premiere" : false,
-        "performanceKey" : "271220261400|27122026",
-        "titleKey" : "271220261400"
-      }, {
-        "title" : "27.12.2026 19:00",
-        "category" : null,
-        "dateTime" : "27.12.2026",
-        "seats" : null,
-        "minPrice" : null,
-        "maxPrice" : null,
-        "url" : "https://mosoperetta.ru/index.php/tools/packages/theater_managment/staff?id=5016&title=%D0%90%D0%9D%D0%9D%D0%90+%D0%9A%D0%90%D0%A0%D0%95%D0%9D%D0%98%D0%9D%D0%90",
-        "premiere" : false,
-        "performanceKey" : "271220261900|27122026",
-        "titleKey" : "271220261900"
+        "performanceKey" : "ближайшиеспектакли|26декабря2026",
+        "titleKey" : "ближайшиеспектакли"
       }, {
         "title" : "ВЕСЕЛАЯ ВДОВА",
         "category" : null,
