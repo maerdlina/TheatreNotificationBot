@@ -292,28 +292,6 @@
         "performanceKey" : "гастролив2026году|",
         "titleKey" : "гастролив2026году"
       }, {
-        "title" : "БЕЛАЯ ГВАРДИЯ М.А. Булгаков",
-        "category" : null,
-        "dateTime" : "",
-        "seats" : null,
-        "minPrice" : null,
-        "maxPrice" : null,
-        "url" : "https://www.maly.ru/spectacle/view?name=belaya-gvardiya",
-        "premiere" : false,
-        "performanceKey" : "белаягвардиямабулгаков|",
-        "titleKey" : "белаягвардиямабулгаков"
-      }, {
-        "title" : "ТАРТЮФ Ж.Б. Мольер",
-        "category" : "Комедия",
-        "dateTime" : "",
-        "seats" : null,
-        "minPrice" : null,
-        "maxPrice" : null,
-        "url" : "https://www.maly.ru/spectacle/view?name=tartuf+",
-        "premiere" : false,
-        "performanceKey" : "тартюфжбмольер|",
-        "titleKey" : "тартюфжбмольер"
-      }, {
         "title" : "ПОДСНЕЖНИКИ ДЛЯ КОРОЛЕВЫ",
         "category" : "Спектакль",
         "dateTime" : "",
@@ -503,25 +481,14 @@
       }, {
         "title" : "2026 год",
         "category" : "Мюзикл",
-        "dateTime" : "25 декабря 2026",
+        "dateTime" : "26 декабря 2026",
         "seats" : null,
         "minPrice" : null,
         "maxPrice" : null,
         "url" : "https://www.maly.ru/afisha",
         "premiere" : false,
-        "performanceKey" : "2026год|25декабря2026",
+        "performanceKey" : "2026год|26декабря2026",
         "titleKey" : "2026год"
-      }, {
-        "title" : "Архив афиш",
-        "category" : "Мюзикл",
-        "dateTime" : "25 декабря 2026",
-        "seats" : null,
-        "minPrice" : null,
-        "maxPrice" : null,
-        "url" : "https://www.maly.ru/afisha-month",
-        "premiere" : false,
-        "performanceKey" : "архивафиш|25декабря2026",
-        "titleKey" : "архивафиш"
       }, {
         "title" : "В ПОИСКАХ ВЕСНЫ",
         "category" : "Спектакль",
@@ -533,6 +500,17 @@
         "premiere" : false,
         "performanceKey" : "впоискахвесны|26декабря2026",
         "titleKey" : "впоискахвесны"
+      }, {
+        "title" : "Архив афиш",
+        "category" : "Мюзикл",
+        "dateTime" : "26 декабря 2026",
+        "seats" : null,
+        "minPrice" : null,
+        "maxPrice" : null,
+        "url" : "https://www.maly.ru/afisha-month",
+        "premiere" : false,
+        "performanceKey" : "архивафиш|26декабря2026",
+        "titleKey" : "архивафиш"
       } ],
       "premiereKeys" : [ ]
     },
