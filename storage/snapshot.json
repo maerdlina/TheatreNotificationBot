@@ -292,39 +292,6 @@
         "performanceKey" : "гастролив2026году|",
         "titleKey" : "гастролив2026году"
       }, {
-        "title" : "ПОДСНЕЖНИКИ ДЛЯ КОРОЛЕВЫ",
-        "category" : "Спектакль",
-        "dateTime" : "",
-        "seats" : null,
-        "minPrice" : null,
-        "maxPrice" : null,
-        "url" : "https://www.maly.ru/spectacle/view?name=12mesyacev",
-        "premiere" : false,
-        "performanceKey" : "подснежникидлякоролевы|",
-        "titleKey" : "подснежникидлякоролевы"
-      }, {
-        "title" : "НЕДОРОСЛЬ Д.И. Фонвизин",
-        "category" : "Комедия",
-        "dateTime" : "",
-        "seats" : null,
-        "minPrice" : null,
-        "maxPrice" : null,
-        "url" : "https://www.maly.ru/spectacle/view?name=nedorosl",
-        "premiere" : false,
-        "performanceKey" : "недоросльдифонвизин|",
-        "titleKey" : "недоросльдифонвизин"
-      }, {
-        "title" : "ФИЗИКИ Ф. Дюрренматт",
-        "category" : "Комедия",
-        "dateTime" : "",
-        "seats" : null,
-        "minPrice" : null,
-        "maxPrice" : null,
-        "url" : "https://www.maly.ru/spectacle/view?name=fiziki",
-        "premiere" : false,
-        "performanceKey" : "физикифдюрренматт|",
-        "titleKey" : "физикифдюрренматт"
-      }, {
         "title" : "МЕТЕЛЬ А.С. Пушкин",
         "category" : "Спектакль",
         "dateTime" : "",
@@ -481,35 +448,24 @@
       }, {
         "title" : "2026 год",
         "category" : "Мюзикл",
-        "dateTime" : "26 декабря 2026",
+        "dateTime" : "27 декабря 2026",
         "seats" : null,
         "minPrice" : null,
         "maxPrice" : null,
         "url" : "https://www.maly.ru/afisha",
         "premiere" : false,
-        "performanceKey" : "2026год|26декабря2026",
+        "performanceKey" : "2026год|27декабря2026",
         "titleKey" : "2026год"
-      }, {
-        "title" : "В ПОИСКАХ ВЕСНЫ",
-        "category" : "Спектакль",
-        "dateTime" : "26 декабря 2026",
-        "seats" : null,
-        "minPrice" : null,
-        "maxPrice" : null,
-        "url" : "https://www.maly.ru/spectacle/view?name=vpoiskahvesny",
-        "premiere" : false,
-        "performanceKey" : "впоискахвесны|26декабря2026",
-        "titleKey" : "впоискахвесны"
       }, {
         "title" : "Архив афиш",
         "category" : "Мюзикл",
-        "dateTime" : "26 декабря 2026",
+        "dateTime" : "27 декабря 2026",
         "seats" : null,
         "minPrice" : null,
         "maxPrice" : null,
         "url" : "https://www.maly.ru/afisha-month",
         "premiere" : false,
-        "performanceKey" : "архивафиш|26декабря2026",
+        "performanceKey" : "архивафиш|27декабря2026",
         "titleKey" : "архивафиш"
       } ],
       "premiereKeys" : [ ]
