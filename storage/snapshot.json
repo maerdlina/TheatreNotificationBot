@@ -292,72 +292,6 @@
         "performanceKey" : "гастролив2026году|",
         "titleKey" : "гастролив2026году"
       }, {
-        "title" : "МЕТЕЛЬ А.С. Пушкин",
-        "category" : "Спектакль",
-        "dateTime" : "",
-        "seats" : null,
-        "minPrice" : null,
-        "maxPrice" : null,
-        "url" : "https://www.maly.ru/spectacle/view?name=metel",
-        "premiere" : false,
-        "performanceKey" : "метельаспушкин|",
-        "titleKey" : "метельаспушкин"
-      }, {
-        "title" : "ЖЕНИТЬБА БАЛЬЗАМИНОВА А.Н.Островский",
-        "category" : null,
-        "dateTime" : "",
-        "seats" : null,
-        "minPrice" : null,
-        "maxPrice" : null,
-        "url" : "https://www.maly.ru/spectacle/view?name=balzaminov",
-        "premiere" : false,
-        "performanceKey" : "женитьбабальзаминовааностровский|",
-        "titleKey" : "женитьбабальзаминовааностровский"
-      }, {
-        "title" : "ЛЕВ ГУРЫЧ СИНИЧКИН, ИЛИ ПРОВИНЦИАЛЬНАЯ ДЕБЮТАНТКА Д.Т. Ленский",
-        "category" : null,
-        "dateTime" : "",
-        "seats" : null,
-        "minPrice" : null,
-        "maxPrice" : null,
-        "url" : "https://www.maly.ru/spectacle/view?name=gurych",
-        "premiere" : false,
-        "performanceKey" : "левгурычсиничкинилипровинциальнаядебютанткадтленский|",
-        "titleKey" : "левгурычсиничкинилипровинциальнаядебютанткадтленский"
-      }, {
-        "title" : "ИГРОК Ф.М. Достоевский",
-        "category" : "Спектакль",
-        "dateTime" : "",
-        "seats" : null,
-        "minPrice" : null,
-        "maxPrice" : null,
-        "url" : "https://www.maly.ru/spectacle/view?name=igrok",
-        "premiere" : false,
-        "performanceKey" : "игрокфмдостоевский|",
-        "titleKey" : "игрокфмдостоевский"
-      }, {
-        "title" : "В ЧУЖОМ ПИРУ ПОХМЕЛЬЕ А.Н. Островский",
-        "category" : null,
-        "dateTime" : "",
-        "seats" : null,
-        "minPrice" : null,
-        "maxPrice" : null,
-        "url" : "https://www.maly.ru/spectacle/view?name=vchuzhompirupohmelye",
-        "premiere" : false,
-        "performanceKey" : "вчужомпирупохмельеаностровский|",
-        "titleKey" : "вчужомпирупохмельеаностровский"
-      }, {
-        "title" : "ПЕСОЧНЫЙ ЧЕЛОВЕК Э.Т.А. Гофман",
-        "category" : null,
-        "dateTime" : "",
-        "seats" : null,
-        "minPrice" : null,
-        "maxPrice" : null,
-        "url" : "https://www.maly.ru/spectacle/view?name=sandman",
-        "premiere" : false,
-        "performanceKey" : "песочныйчеловекэтагофман|",
-        "titleKey" : "песочныйчеловекэтагофман"
-      }, {
         "title" : "БРОДСКИЙ. ХОРЕОДРАМА",
         "category" : "Драма",
         "dateTime" : "",
@@ -401,6 +335,17 @@
         "premiere" : false,
         "performanceKey" : "весьмаостроумнаяипревеселаякомедияовиндзорскихженушкахушекспир|",
         "titleKey" : "весьмаостроумнаяипревеселаякомедияовиндзорскихженушкахушекспир"
+      }, {
+        "title" : "ЛЕВ ГУРЫЧ СИНИЧКИН, ИЛИ ПРОВИНЦИАЛЬНАЯ ДЕБЮТАНТКА Д.Т. Ленский",
+        "category" : null,
+        "dateTime" : "",
+        "seats" : null,
+        "minPrice" : null,
+        "maxPrice" : null,
+        "url" : "https://www.maly.ru/spectacle/view?name=gurych",
+        "premiere" : false,
+        "performanceKey" : "левгурычсиничкинилипровинциальнаядебютанткадтленский|",
+        "titleKey" : "левгурычсиничкинилипровинциальнаядебютанткадтленский"
       }, {
         "title" : "БЕСПРИДАННИЦА А.Н. Островский",
         "category" : null,
@@ -448,24 +393,24 @@
       }, {
         "title" : "2026 год",
         "category" : "Мюзикл",
-        "dateTime" : "27 декабря 2026",
+        "dateTime" : "28 декабря 2026",
         "seats" : null,
         "minPrice" : null,
         "maxPrice" : null,
         "url" : "https://www.maly.ru/afisha",
         "premiere" : false,
-        "performanceKey" : "2026год|27декабря2026",
+        "performanceKey" : "2026год|28декабря2026",
         "titleKey" : "2026год"
       }, {
         "title" : "Архив афиш",
         "category" : "Мюзикл",
-        "dateTime" : "27 декабря 2026",
+        "dateTime" : "28 декабря 2026",
         "seats" : null,
         "minPrice" : null,
         "maxPrice" : null,
         "url" : "https://www.maly.ru/afisha-month",
         "premiere" : false,
-        "performanceKey" : "архивафиш|27декабря2026",
+        "performanceKey" : "архивафиш|28декабря2026",
         "titleKey" : "архивафиш"
       } ],
       "premiereKeys" : [ ]
